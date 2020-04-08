@@ -5,11 +5,11 @@
 
 ## Tipovi korisnika
 
-1. Neregistrovani korisnici: mogu da pregledaju informacije o avionskim kompanijama, letovima, slobodnim mestima, rent-a-car servisima;
+- Neregistrovani korisnici (1): mogu da pregledaju informacije o avionskim kompanijama, letovima, slobodnim mestima, rent-a-car servisima;
 
-4. Administrator rent-a-car servisa: mogu da definišu vozila koja su raspoloživa za iznajmljivanje, cenovnik usluga, dobijaju izveštaje o slobodnim i zauzetim vozilima za određeni period, ocenama korisnika i ostvareno
+- Administrator rent-a-car servisa (4): mogu da definišu vozila koja su raspoloživa za iznajmljivanje, cenovnik usluga, dobijaju izveštaje o slobodnim i zauzetim vozilima za određeni period, ocenama korisnika i ostvareno
 
-5. Administrator sistema: mogu da registruju aviokompanije, rent-a-car servise i njihove administratore.
+- Administrator sistema (5): mogu da registruju aviokompanije, rent-a-car servise i njihove administratore.
 
 ## Funkcije
 
